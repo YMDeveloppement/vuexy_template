@@ -11,252 +11,252 @@ overrides:
 
 dependencies:
   '@casl/ability':
-    specifier: ^6.7.0
+    specifier: 6.7.0
     version: 6.7.0
   '@casl/vue':
-    specifier: ^2.2.2
+    specifier: 2.2.2
     version: 2.2.2(@casl/ability@6.7.0)(vue@3.4.21)
   '@floating-ui/dom':
     specifier: 1.6.1
     version: 1.6.1
   '@iconify-json/fa':
-    specifier: ^1.1.8
+    specifier: 1.1.8
     version: 1.1.8
   '@iconify-json/tabler':
-    specifier: ^1.1.106
+    specifier: 1.1.106
     version: 1.1.106
   '@sindresorhus/is':
-    specifier: ^6.2.0
+    specifier: 6.2.0
     version: 6.2.0
   '@tiptap/extension-highlight':
-    specifier: ^2.2.4
+    specifier: 2.2.4
     version: 2.2.4(@tiptap/core@2.2.4)
   '@tiptap/extension-image':
-    specifier: ^2.2.4
+    specifier: 2.2.4
     version: 2.2.4(@tiptap/core@2.2.4)
   '@tiptap/extension-link':
-    specifier: ^2.2.4
+    specifier: 2.2.4
     version: 2.2.4(@tiptap/core@2.2.4)(@tiptap/pm@2.2.4)
   '@tiptap/extension-text-align':
-    specifier: ^2.2.4
+    specifier: 2.2.4
     version: 2.2.4(@tiptap/core@2.2.4)
   '@tiptap/pm':
-    specifier: ^2.2.4
+    specifier: 2.2.4
     version: 2.2.4
   '@tiptap/starter-kit':
-    specifier: ^2.2.4
+    specifier: 2.2.4
     version: 2.2.4(@tiptap/pm@2.2.4)
   '@tiptap/vue-3':
-    specifier: ^2.2.4
+    specifier: 2.2.4
     version: 2.2.4(@tiptap/core@2.2.4)(@tiptap/pm@2.2.4)(vue@3.4.21)
   '@vueuse/core':
-    specifier: ^10.9.0
+    specifier: 10.9.0
     version: 10.9.0(vue@3.4.21)
   '@vueuse/math':
-    specifier: ^10.9.0
+    specifier: 10.9.0
     version: 10.9.0(vue@3.4.21)
   apexcharts:
-    specifier: ^3.46.0
+    specifier: 3.46.0
     version: 3.46.0
   chart.js:
-    specifier: ^4.4.2
+    specifier: 4.4.2
     version: 4.4.2
   cookie-es:
-    specifier: ^1.0.0
+    specifier: 1.0.0
     version: 1.0.0
   eslint-plugin-regexp:
-    specifier: ^2.2.0
+    specifier: 2.2.0
     version: 2.2.0(eslint@8.57.0)
   jwt-decode:
-    specifier: ^4.0.0
+    specifier: 4.0.0
     version: 4.0.0
   mapbox-gl:
     specifier: 3.1.2
     version: 3.1.2
   ofetch:
-    specifier: ^1.3.3
+    specifier: 1.3.3
     version: 1.3.3
   pinia:
-    specifier: ^2.1.7
+    specifier: 2.1.7
     version: 2.1.7(typescript@5.3.3)(vue@3.4.21)
   prismjs:
-    specifier: ^1.29.0
+    specifier: 1.29.0
     version: 1.29.0
   roboto-fontface:
-    specifier: ^0.10.0
+    specifier: 0.10.0
     version: 0.10.0
   shepherd.js:
-    specifier: ^11.2.0
+    specifier: 11.2.0
     version: 11.2.0
   swiper:
-    specifier: ^11.0.7
+    specifier: 11.0.7
     version: 11.0.7
   ufo:
-    specifier: ^1.4.0
+    specifier: 1.4.0
     version: 1.4.0
   unplugin-vue-define-options:
-    specifier: ^1.4.2
+    specifier: 1.4.2
     version: 1.4.2(vue@3.4.21)
   vue:
-    specifier: ^3.4.21
+    specifier: 3.4.21
     version: 3.4.21(typescript@5.3.3)
   vue-chartjs:
-    specifier: ^5.3.0
+    specifier: 5.3.0
     version: 5.3.0(chart.js@4.4.2)(vue@3.4.21)
   vue-flatpickr-component:
     specifier: 11.0.3
     version: 11.0.3(vue@3.4.21)
   vue-i18n:
-    specifier: ^9.10.1
+    specifier: 9.10.1
     version: 9.10.1(vue@3.4.21)
   vue-prism-component:
-    specifier: ^2.0.0
+    specifier: 2.0.0
     version: 2.0.0
   vue-router:
-    specifier: ^4.3.0
+    specifier: 4.3.0
     version: 4.3.0(vue@3.4.21)
   vue3-apexcharts:
-    specifier: ^1.5.2
+    specifier: 1.5.2
     version: 1.5.2(apexcharts@3.46.0)(vue@3.4.21)
   vue3-perfect-scrollbar:
-    specifier: ^1.6.1
+    specifier: 1.6.1
     version: 1.6.1(postcss@8.4.35)
   vuetify:
     specifier: 3.5.2
     version: 3.5.2(typescript@5.3.3)(vite-plugin-vuetify@2.0.1)(vue-i18n@9.10.1)(vue@3.4.21)
   webfontloader:
-    specifier: ^1.6.28
+    specifier: 1.6.28
     version: 1.6.28
 
 devDependencies:
   '@antfu/eslint-config-vue':
-    specifier: ^0.43.1
+    specifier: 0.43.1
     version: 0.43.1(@typescript-eslint/eslint-plugin@6.21.0)(@typescript-eslint/parser@6.21.0)(eslint-import-resolver-typescript@3.6.1)(eslint@8.57.0)(typescript@5.3.3)
   '@antfu/utils':
-    specifier: ^0.7.7
+    specifier: 0.7.7
     version: 0.7.7
   '@fullcalendar/core':
-    specifier: ^6.1.11
+    specifier: 6.1.11
     version: 6.1.11
   '@fullcalendar/daygrid':
-    specifier: ^6.1.11
+    specifier: 6.1.11
     version: 6.1.11(@fullcalendar/core@6.1.11)
   '@fullcalendar/interaction':
-    specifier: ^6.1.11
+    specifier: 6.1.11
     version: 6.1.11(@fullcalendar/core@6.1.11)
   '@fullcalendar/list':
-    specifier: ^6.1.11
+    specifier: 6.1.11
     version: 6.1.11(@fullcalendar/core@6.1.11)
   '@fullcalendar/timegrid':
-    specifier: ^6.1.11
+    specifier: 6.1.11
     version: 6.1.11(@fullcalendar/core@6.1.11)
   '@fullcalendar/vue3':
-    specifier: ^6.1.11
+    specifier: 6.1.11
     version: 6.1.11(@fullcalendar/core@6.1.11)(vue@3.4.21)
   '@iconify-json/mdi':
-    specifier: ^1.1.64
+    specifier: 1.1.64
     version: 1.1.64
   '@iconify/tools':
-    specifier: ^4.0.2
+    specifier: 4.0.2
     version: 4.0.2
   '@iconify/utils':
-    specifier: ^2.1.22
+    specifier: 2.1.22
     version: 2.1.22
   '@iconify/vue':
     specifier: 4.1.1
     version: 4.1.1(vue@3.4.21)
   '@intlify/unplugin-vue-i18n':
-    specifier: ^2.0.0
+    specifier: 2.0.0
     version: 2.0.0(vue-i18n@9.10.1)
   '@stylistic/stylelint-config':
-    specifier: ^1.0.1
+    specifier: 1.0.1
     version: 1.0.1(stylelint@16.2.1)
   '@stylistic/stylelint-plugin':
-    specifier: ^2.1.0
+    specifier: 2.1.0
     version: 2.1.0(stylelint@16.2.1)
   '@tiptap/extension-character-count':
-    specifier: ^2.2.4
+    specifier: 2.2.4
     version: 2.2.4(@tiptap/core@2.2.4)(@tiptap/pm@2.2.4)
   '@tiptap/extension-placeholder':
-    specifier: ^2.2.4
+    specifier: 2.2.4
     version: 2.2.4(@tiptap/core@2.2.4)(@tiptap/pm@2.2.4)
   '@tiptap/extension-subscript':
-    specifier: ^2.2.4
+    specifier: 2.2.4
     version: 2.2.4(@tiptap/core@2.2.4)
   '@tiptap/extension-superscript':
-    specifier: ^2.2.4
+    specifier: 2.2.4
     version: 2.2.4(@tiptap/core@2.2.4)
   '@tiptap/extension-underline':
-    specifier: ^2.2.4
+    specifier: 2.2.4
     version: 2.2.4(@tiptap/core@2.2.4)
   '@types/mapbox-gl':
-    specifier: ^2.7.21
+    specifier: 2.7.21
     version: 2.7.21
   '@types/node':
-    specifier: ^20.11.24
+    specifier: 20.11.24
     version: 20.11.24
   '@types/webfontloader':
-    specifier: ^1.6.38
+    specifier: 1.6.38
     version: 1.6.38
   '@typescript-eslint/eslint-plugin':
-    specifier: ^6.21.0
+    specifier: 6.21.0
     version: 6.21.0(@typescript-eslint/parser@6.21.0)(eslint@8.57.0)(typescript@5.3.3)
   '@typescript-eslint/parser':
-    specifier: ^6.21.0
+    specifier: 6.21.0
     version: 6.21.0(eslint@8.57.0)(typescript@5.3.3)
   '@videojs-player/vue':
-    specifier: ^1.0.0
+    specifier: 1.0.0
     version: 1.0.0(@types/video.js@7.3.57)(video.js@8.6.0)(vue@3.4.21)
   '@vitejs/plugin-vue':
-    specifier: ^5.0.4
+    specifier: 5.0.4
     version: 5.0.4(vite@5.1.4)(vue@3.4.21)
   '@vitejs/plugin-vue-jsx':
-    specifier: ^3.1.0
+    specifier: 3.1.0
     version: 3.1.0(vite@5.1.4)(vue@3.4.21)
   eslint:
-    specifier: ^8.57.0
+    specifier: 8.57.0
     version: 8.57.0
   eslint-config-airbnb-base:
-    specifier: ^15.0.0
+    specifier: 15.0.0
     version: 15.0.0(eslint-plugin-import@2.29.1)(eslint@8.57.0)
   eslint-import-resolver-typescript:
-    specifier: ^3.6.1
+    specifier: 3.6.1
     version: 3.6.1(@typescript-eslint/parser@6.21.0)(eslint-plugin-import@2.29.1)(eslint@8.57.0)
   eslint-plugin-case-police:
-    specifier: ^0.6.1
+    specifier: 0.6.1
     version: 0.6.1(eslint@8.57.0)(typescript@5.3.3)
   eslint-plugin-import:
-    specifier: ^2.29.1
+    specifier: 2.29.1
     version: 2.29.1(@typescript-eslint/parser@6.21.0)(eslint-import-resolver-typescript@3.6.1)(eslint@8.57.0)
   eslint-plugin-promise:
-    specifier: ^6.1.1
+    specifier: 6.1.1
     version: 6.1.1(eslint@8.57.0)
   eslint-plugin-regex:
-    specifier: ^1.10.0
+    specifier: 1.10.0
     version: 1.10.0(eslint@8.57.0)
   eslint-plugin-sonarjs:
-    specifier: ^0.23.0
+    specifier: 0.23.0
     version: 0.23.0(eslint@8.57.0)
   eslint-plugin-unicorn:
-    specifier: ^50.0.1
+    specifier: 50.0.1
     version: 50.0.1(eslint@8.57.0)
   eslint-plugin-vue:
-    specifier: ^9.22.0
+    specifier: 9.22.0
     version: 9.22.0(eslint@8.57.0)
   msw:
-    specifier: ^2.2.2
+    specifier: 2.2.2
     version: 2.2.2(typescript@5.3.3)
   postcss-html:
-    specifier: ^1.6.0
+    specifier: 1.6.0
     version: 1.6.0
   postcss-scss:
-    specifier: ^4.0.9
+    specifier: 4.0.9
     version: 4.0.9(postcss@8.4.35)
   sass:
-    specifier: ^1.71.1
+    specifier: 1.71.1
     version: 1.71.1
   shikiji:
-    specifier: ^0.10.2
+    specifier: 0.10.2
     version: 0.10.2
   stylelint:
     specifier: 16.2.1
@@ -271,46 +271,46 @@ devDependencies:
     specifier: 5.0.1
     version: 5.0.1(stylelint@16.2.1)
   tsx:
-    specifier: ^4.7.1
+    specifier: 4.7.1
     version: 4.7.1
   type-fest:
-    specifier: ^4.10.3
+    specifier: 4.10.3
     version: 4.10.3
   typescript:
-    specifier: ^5.3.3
+    specifier: 5.3.3
     version: 5.3.3
   unplugin-auto-import:
-    specifier: ^0.17.5
+    specifier: 0.17.5
     version: 0.17.5(@vueuse/core@10.9.0)
   unplugin-vue-components:
-    specifier: ^0.26.0
+    specifier: 0.26.0
     version: 0.26.0(vue@3.4.21)
   unplugin-vue-router:
-    specifier: ^0.7.0
+    specifier: 0.7.0
     version: 0.7.0(vue-router@4.3.0)(vue@3.4.21)
   video.js:
     specifier: 8.6.0
     version: 8.6.0
   vite:
-    specifier: ^5.1.4
+    specifier: 5.1.4
     version: 5.1.4(@types/node@20.11.24)(sass@1.71.1)
   vite-plugin-vue-devtools:
     specifier: 7.0.16
     version: 7.0.16(vite@5.1.4)(vue@3.4.21)
   vite-plugin-vue-layouts:
-    specifier: ^0.11.0
+    specifier: 0.11.0
     version: 0.11.0(vite@5.1.4)(vue-router@4.3.0)(vue@3.4.21)
   vite-plugin-vuetify:
     specifier: 2.0.1
     version: 2.0.1(vite@5.1.4)(vue@3.4.21)(vuetify@3.5.2)
   vite-svg-loader:
-    specifier: ^5.1.0
+    specifier: 5.1.0
     version: 5.1.0(vue@3.4.21)
   vue-shepherd:
-    specifier: ^3.0.0
+    specifier: 3.0.0
     version: 3.0.0(vue@3.4.21)
   vue-tsc:
-    specifier: ^1.8.27
+    specifier: 1.8.27
     version: 1.8.27(typescript@5.3.3)
 
 packages:
@@ -329,6 +329,7 @@ packages:
 
   /@antfu/eslint-config-basic@0.43.1(@typescript-eslint/eslint-plugin@6.21.0)(@typescript-eslint/parser@6.21.0)(eslint-import-resolver-typescript@3.6.1)(eslint@8.57.0)(typescript@5.3.3):
     resolution: {integrity: sha512-SW6hmGmqI985fsCJ+oivo4MbiMmRMgCJ0Ne8j/hwCB6O6Mc0m5bDqYeKn5HqFhvZhG84GEg5jPDKNiHrBYnQjw==}
+    deprecated: Deprecated, please migrate to @antfu/eslint-config with the flat config
     peerDependencies:
       eslint: '>=7.4.0'
     dependencies:
@@ -360,6 +361,7 @@ packages:
 
   /@antfu/eslint-config-ts@0.43.1(eslint-import-resolver-typescript@3.6.1)(eslint@8.57.0)(typescript@5.3.3):
     resolution: {integrity: sha512-s3zItBSopYbM/3eii/JKas1PmWR+wCPRNS89qUi4zxPvpuIgN5mahkBvbsCiWacrNFtLxe1zGgo5qijBhVfuvA==}
+    deprecated: Deprecated, please migrate to @antfu/eslint-config with the flat config
     peerDependencies:
       eslint: '>=7.4.0'
       typescript: '>=3.9'
@@ -380,6 +382,7 @@ packages:
 
   /@antfu/eslint-config-vue@0.43.1(@typescript-eslint/eslint-plugin@6.21.0)(@typescript-eslint/parser@6.21.0)(eslint-import-resolver-typescript@3.6.1)(eslint@8.57.0)(typescript@5.3.3):
     resolution: {integrity: sha512-HxOfe8Vl+DPrzssbs5LHRDCnBtCy1LSA1DIeV71IC+iTpzoASFahSsVX5qckYu1InFgUm93XOhHCWm34LzPsvg==}
+    deprecated: Deprecated, please migrate to @antfu/eslint-config with the flat config
     peerDependencies:
       eslint: '>=7.4.0'
     dependencies:
@@ -1094,6 +1097,7 @@ packages:
   /@humanwhocodes/config-array@0.11.14:
     resolution: {integrity: sha512-3T8LkOmg45BV5FICb15QQMsyUSWrQ8AygVfC7ZG32zOalnqrilm018ZVCw0eapXux8FtA33q8PSRSstjee3jSg==}
     engines: {node: '>=10.10.0'}
+    deprecated: Use @eslint/config-array instead
     dependencies:
       '@humanwhocodes/object-schema': 2.0.2
       debug: 4.3.4
@@ -1107,6 +1111,7 @@ packages:
 
   /@humanwhocodes/object-schema@2.0.2:
     resolution: {integrity: sha512-6EwiSjwWYP7pTckG6I5eyFANjPhmPjUX9JRLUSfNPC7FX7zK9gyZAfUEaECL6ALTpGX5AjnBq3C9XmVWPitNpw==}
+    deprecated: Use @eslint/object-schema instead
 
   /@iconify-json/fa@1.1.8:
     resolution: {integrity: sha512-he23ZsuDxA6Hx7rnrEpSJnmu7t7RtG/SbrENZhMSPiZ4bNRGHjyPZimtOy10k2/nfwNsW57ECDsO5eK0BkcoMg==}
@@ -1613,7 +1618,7 @@ packages:
   /@tiptap/extension-blockquote@2.2.4(@tiptap/core@2.2.4):
     resolution: {integrity: sha512-FrfPnn0VgVrUwWLwja1afX99JGLp6PE9ThVcmri+tLwUZQvTTVcCvHoCdOakav3/nge1+aV4iE3tQdyq1tWI9Q==}
     peerDependencies:
-      '@tiptap/core': ^2
+      '@tiptap/core': ^2.0.0
     dependencies:
       '@tiptap/core': 2.2.4(@tiptap/pm@2.2.4)
     dev: false
@@ -1621,7 +1626,7 @@ packages:
   /@tiptap/extension-bold@2.2.4(@tiptap/core@2.2.4):
     resolution: {integrity: sha512-v3tTLc8YESFZPOGj5ByFr8VbmQ/PTo49T1vsK50VubxIN/5r9cXlKH8kb3dZlZxCxJa3FrXNO/M8rdGBSWQvSg==}
     peerDependencies:
-      '@tiptap/core': ^2
+      '@tiptap/core': ^2.0.0
     dependencies:
       '@tiptap/core': 2.2.4(@tiptap/pm@2.2.4)
     dev: false
@@ -1629,7 +1634,7 @@ packages:
   /@tiptap/extension-bubble-menu@2.2.4(@tiptap/core@2.2.4)(@tiptap/pm@2.2.4):
     resolution: {integrity: sha512-Nx1fS9jcFlhxaTDYlnayz2UulhK6CMaePc36+7PQIVI+u20RhgTCRNr25zKNemvsiM0RPZZVUjlHkxC0l5as1Q==}
     peerDependencies:
-      '@tiptap/core': ^2
+      '@tiptap/core': ^2.0.0
       '@tiptap/pm': ^2.0.0
     dependencies:
       '@tiptap/core': 2.2.4(@tiptap/pm@2.2.4)
@@ -1640,7 +1645,7 @@ packages:
   /@tiptap/extension-bullet-list@2.2.4(@tiptap/core@2.2.4):
     resolution: {integrity: sha512-z/MPmW8bhRougMuorl6MAQBXeK4rhlP+jBWlNwT+CT8h5IkXqPnDbM1sZeagp2nYfVV6Yc4RWpzimqHHtGnYTA==}
     peerDependencies:
-      '@tiptap/core': ^2
+      '@tiptap/core': ^2.0.0
     dependencies:
       '@tiptap/core': 2.2.4(@tiptap/pm@2.2.4)
     dev: false
@@ -1648,7 +1653,7 @@ packages:
   /@tiptap/extension-character-count@2.2.4(@tiptap/core@2.2.4)(@tiptap/pm@2.2.4):
     resolution: {integrity: sha512-gUeWiIB3Y2+6CuEUq2hKS7BEgvj7l6zAx/xPWlKCbfIyhpQh58m7QLB2OEmdw1EJnGA9VgxqrqOkvdZp8E6vEA==}
     peerDependencies:
-      '@tiptap/core': ^2
+      '@tiptap/core': ^2.0.0
       '@tiptap/pm': ^2.0.0
     dependencies:
       '@tiptap/core': 2.2.4(@tiptap/pm@2.2.4)
@@ -1658,7 +1663,7 @@ packages:
   /@tiptap/extension-code-block@2.2.4(@tiptap/core@2.2.4)(@tiptap/pm@2.2.4):
     resolution: {integrity: sha512-h6WV9TmaBEZmvqe1ezMR83DhCPUap6P2mSR5pwVk0WVq6rvZjfgU0iF3EetBJOeDgPlz7cNe2NMDfVb1nGTM/g==}
     peerDependencies:
-      '@tiptap/core': ^2
+      '@tiptap/core': ^2.0.0
       '@tiptap/pm': ^2.0.0
     dependencies:
       '@tiptap/core': 2.2.4(@tiptap/pm@2.2.4)
@@ -1668,7 +1673,7 @@ packages:
   /@tiptap/extension-code@2.2.4(@tiptap/core@2.2.4):
     resolution: {integrity: sha512-JB4SJ2mUU/9qXFUf+K5K9szvovnN9AIcCb0f0UlcVBuddKHSqCl3wO3QJgYt44BfQTLMNuyzr+zVqfFd6BNt/g==}
     peerDependencies:
-      '@tiptap/core': ^2
+      '@tiptap/core': ^2.0.0
     dependencies:
       '@tiptap/core': 2.2.4(@tiptap/pm@2.2.4)
     dev: false
@@ -1676,7 +1681,7 @@ packages:
   /@tiptap/extension-document@2.2.4(@tiptap/core@2.2.4):
     resolution: {integrity: sha512-z+05xGK0OFoXV1GL+/8bzcZuWMdMA3+EKwk5c+iziG60VZcvGTF7jBRsZidlu9Oaj0cDwWHCeeo6L9SgSh6i2A==}
     peerDependencies:
-      '@tiptap/core': ^2
+      '@tiptap/core': ^2.0.0
     dependencies:
       '@tiptap/core': 2.2.4(@tiptap/pm@2.2.4)
     dev: false
@@ -1684,7 +1689,7 @@ packages:
   /@tiptap/extension-dropcursor@2.2.4(@tiptap/core@2.2.4)(@tiptap/pm@2.2.4):
     resolution: {integrity: sha512-IHwkEKmqpqXyJi16h7871NrcIqeyN7I6XRE2qdqi+MhGigVWI8nWHoYbjRKa7K/1uhs5zeRYyDlq5EuZyL6mgA==}
     peerDependencies:
-      '@tiptap/core': ^2
+      '@tiptap/core': ^2.0.0
       '@tiptap/pm': ^2.0.0
     dependencies:
       '@tiptap/core': 2.2.4(@tiptap/pm@2.2.4)
@@ -1694,7 +1699,7 @@ packages:
   /@tiptap/extension-floating-menu@2.2.4(@tiptap/core@2.2.4)(@tiptap/pm@2.2.4):
     resolution: {integrity: sha512-U25l7PEzOmlAPugNRl8t8lqyhQZS6W/+3f92+FdwW9qXju3i62iX/3OGCC3Gv+vybmQ4fbZmMjvl+VDfenNi3A==}
     peerDependencies:
-      '@tiptap/core': ^2
+      '@tiptap/core': ^2.0.0
       '@tiptap/pm': ^2.0.0
     dependencies:
       '@tiptap/core': 2.2.4(@tiptap/pm@2.2.4)
@@ -1705,7 +1710,7 @@ packages:
   /@tiptap/extension-gapcursor@2.2.4(@tiptap/core@2.2.4)(@tiptap/pm@2.2.4):
     resolution: {integrity: sha512-Y6htT/RDSqkQ1UwG2Ia+rNVRvxrKPOs3RbqKHPaWr3vbFWwhHyKhMCvi/FqfI3d5pViVHOZQ7jhb5hT/a0BmNw==}
     peerDependencies:
-      '@tiptap/core': ^2
+      '@tiptap/core': ^2.0.0
       '@tiptap/pm': ^2.0.0
     dependencies:
       '@tiptap/core': 2.2.4(@tiptap/pm@2.2.4)
@@ -1715,7 +1720,7 @@ packages:
   /@tiptap/extension-hard-break@2.2.4(@tiptap/core@2.2.4):
     resolution: {integrity: sha512-FPvS57GcqHIeLbPKGJa3gnH30Xw+YB1PXXnAWG2MpnMtc2Vtj1l5xaYYBZB+ADdXLAlU0YMbKhFLQO4+pg1Isg==}
     peerDependencies:
-      '@tiptap/core': ^2
+      '@tiptap/core': ^2.0.0
     dependencies:
       '@tiptap/core': 2.2.4(@tiptap/pm@2.2.4)
     dev: false
@@ -1723,7 +1728,7 @@ packages:
   /@tiptap/extension-heading@2.2.4(@tiptap/core@2.2.4):
     resolution: {integrity: sha512-gkq7Ns2FcrOCRq7Q+VRYt5saMt2R9g4REAtWy/jEevJ5UV5vA2AiGnYDmxwAkHutoYU0sAUkjqx37wE0wpamNw==}
     peerDependencies:
-      '@tiptap/core': ^2
+      '@tiptap/core': ^2.0.0
     dependencies:
       '@tiptap/core': 2.2.4(@tiptap/pm@2.2.4)
     dev: false
@@ -1731,7 +1736,7 @@ packages:
   /@tiptap/extension-highlight@2.2.4(@tiptap/core@2.2.4):
     resolution: {integrity: sha512-GGl6ehKQ0Q0gGgUQhkWg2XYPfhVU5c0JD3NHzV4OrBP6JAtFeMYeSLdfYzFcmoYnGafvSZaJ3NukUvnDHZGzRg==}
     peerDependencies:
-      '@tiptap/core': ^2
+      '@tiptap/core': ^2.0.0
     dependencies:
       '@tiptap/core': 2.2.4(@tiptap/pm@2.2.4)
     dev: false
@@ -1739,7 +1744,7 @@ packages:
   /@tiptap/extension-history@2.2.4(@tiptap/core@2.2.4)(@tiptap/pm@2.2.4):
     resolution: {integrity: sha512-FDM32XYF5NU4mzh+fJ8w2CyUqv0l2Nl15sd6fOhQkVxSj8t57z+DUXc9ZR3zkH+1RAagYJo/2Gu3e99KpMr0tg==}
     peerDependencies:
-      '@tiptap/core': ^2
+      '@tiptap/core': ^2.0.0
       '@tiptap/pm': ^2.0.0
     dependencies:
       '@tiptap/core': 2.2.4(@tiptap/pm@2.2.4)
@@ -1749,7 +1754,7 @@ packages:
   /@tiptap/extension-horizontal-rule@2.2.4(@tiptap/core@2.2.4)(@tiptap/pm@2.2.4):
     resolution: {integrity: sha512-iCRHjFQQHApWg3R4fkKkJQhWEOdu1Fdc4YEAukdOXPSg3fg36IwjvsMXjt9SYBtVZ+iio3rORCZGXyMvgCH9uw==}
     peerDependencies:
-      '@tiptap/core': ^2
+      '@tiptap/core': ^2.0.0
       '@tiptap/pm': ^2.0.0
     dependencies:
       '@tiptap/core': 2.2.4(@tiptap/pm@2.2.4)
@@ -1759,7 +1764,7 @@ packages:
   /@tiptap/extension-image@2.2.4(@tiptap/core@2.2.4):
     resolution: {integrity: sha512-xOnqZpnP/fAfmK5AKmXplVQdXBtY5AoZ9B+qllH129aLABaDRzl3e14ZRHC8ahQawOmCe6AOCCXYUBXDOlY5Jg==}
     peerDependencies:
-      '@tiptap/core': ^2
+      '@tiptap/core': ^2.0.0
     dependencies:
       '@tiptap/core': 2.2.4(@tiptap/pm@2.2.4)
     dev: false
@@ -1767,7 +1772,7 @@ packages:
   /@tiptap/extension-italic@2.2.4(@tiptap/core@2.2.4):
     resolution: {integrity: sha512-qIhGNvWnsQswSgEMRA8jQQjxfkOGNAuNWKEVQX9DPoqAUgknT41hQcAMP8L2+OdACpb2jbVMOO5Cy5Dof2L8/w==}
     peerDependencies:
-      '@tiptap/core': ^2
+      '@tiptap/core': ^2.0.0
     dependencies:
       '@tiptap/core': 2.2.4(@tiptap/pm@2.2.4)
     dev: false
@@ -1775,7 +1780,7 @@ packages:
   /@tiptap/extension-link@2.2.4(@tiptap/core@2.2.4)(@tiptap/pm@2.2.4):
     resolution: {integrity: sha512-Qsx0cFZm4dxbkToXs5TcXbSoUdicv8db1gV1DYIZdETqjBm4wFjlzCUP7hPHFlvNfeSy1BzAMRt+RpeuiwvxWQ==}
     peerDependencies:
-      '@tiptap/core': ^2
+      '@tiptap/core': ^2.0.0
       '@tiptap/pm': ^2.0.0
     dependencies:
       '@tiptap/core': 2.2.4(@tiptap/pm@2.2.4)
@@ -1786,7 +1791,7 @@ packages:
   /@tiptap/extension-list-item@2.2.4(@tiptap/core@2.2.4):
     resolution: {integrity: sha512-lPLKGKsHpM9ClUa8n7GEUn8pG6HCYU0vFruIy3l2t6jZdHkrgBnYtVGMZ13K8UDnj/hlAlccxku0D0P4mA1Vrg==}
     peerDependencies:
-      '@tiptap/core': ^2
+      '@tiptap/core': ^2.0.0
     dependencies:
       '@tiptap/core': 2.2.4(@tiptap/pm@2.2.4)
     dev: false
@@ -1794,7 +1799,7 @@ packages:
   /@tiptap/extension-ordered-list@2.2.4(@tiptap/core@2.2.4):
     resolution: {integrity: sha512-TpFy140O9Af1JciXt+xwqYUXxcJ6YG8zi/B5UDJujp+FH5sCmlYYBBnWxiFMhVaj6yEmA2eafu1qUkic/1X5Aw==}
     peerDependencies:
-      '@tiptap/core': ^2
+      '@tiptap/core': ^2.0.0
     dependencies:
       '@tiptap/core': 2.2.4(@tiptap/pm@2.2.4)
     dev: false
@@ -1802,7 +1807,7 @@ packages:
   /@tiptap/extension-paragraph@2.2.4(@tiptap/core@2.2.4):
     resolution: {integrity: sha512-m1KwyvTNJxsq7StbspbcOhxO4Wk4YpElDbqOouWi+H4c8azdpI5Pn96ZqhFeE9bSyjByg6OcB/wqoJsLbeFWdQ==}
     peerDependencies:
-      '@tiptap/core': ^2
+      '@tiptap/core': ^2.0.0
     dependencies:
       '@tiptap/core': 2.2.4(@tiptap/pm@2.2.4)
     dev: false
@@ -1810,7 +1815,7 @@ packages:
   /@tiptap/extension-placeholder@2.2.4(@tiptap/core@2.2.4)(@tiptap/pm@2.2.4):
     resolution: {integrity: sha512-UL4Fn9T33SoS7vdI3NnSxBJVeGUIgCIutgXZZ5J8CkcRoDIeS78z492z+6J+qGctHwTd0xUL5NzNJI82HfiTdg==}
     peerDependencies:
-      '@tiptap/core': ^2
+      '@tiptap/core': ^2.0.0
       '@tiptap/pm': ^2.0.0
     dependencies:
       '@tiptap/core': 2.2.4(@tiptap/pm@2.2.4)
@@ -1820,7 +1825,7 @@ packages:
   /@tiptap/extension-strike@2.2.4(@tiptap/core@2.2.4):
     resolution: {integrity: sha512-/a2EwQgA+PpG17V2tVRspcrIY0SN3blwcgM7lxdW4aucGkqSKnf7+91dkhQEwCZ//o8kv9mBCyRoCUcGy6S5Xg==}
     peerDependencies:
-      '@tiptap/core': ^2
+      '@tiptap/core': ^2.0.0
     dependencies:
       '@tiptap/core': 2.2.4(@tiptap/pm@2.2.4)
     dev: false
@@ -1828,7 +1833,7 @@ packages:
   /@tiptap/extension-subscript@2.2.4(@tiptap/core@2.2.4):
     resolution: {integrity: sha512-W8HVGJNqRT7Ho5LIlTn/yaOHpRnfSWPGh5YxMDmmR4fH+mG4ZgwOrxS7D1HrE1Ak9YZ+/ebFyRUHhcdUVu46Bg==}
     peerDependencies:
-      '@tiptap/core': ^2
+      '@tiptap/core': ^2.0.0
     dependencies:
       '@tiptap/core': 2.2.4(@tiptap/pm@2.2.4)
     dev: true
@@ -1836,7 +1841,7 @@ packages:
   /@tiptap/extension-superscript@2.2.4(@tiptap/core@2.2.4):
     resolution: {integrity: sha512-RUmQ92Yow1z1GSVWV7TxqXaH9XpmA+TohDAWtXokLlfNfodz99zLOxPFf/+kE1voSFLuJxwHsWS9TV27V3N3aA==}
     peerDependencies:
-      '@tiptap/core': ^2
+      '@tiptap/core': ^2.0.0
     dependencies:
       '@tiptap/core': 2.2.4(@tiptap/pm@2.2.4)
     dev: true
@@ -1844,7 +1849,7 @@ packages:
   /@tiptap/extension-text-align@2.2.4(@tiptap/core@2.2.4):
     resolution: {integrity: sha512-iojhpsv3n/r4g/4wMFl1d85RloWrAV3TRUJluurPQZJdrJ7ynJ2fiPqmigAXyaYAJ3+a1ryu9JPlktT9RdYO/A==}
     peerDependencies:
-      '@tiptap/core': ^2
+      '@tiptap/core': ^2.0.0
     dependencies:
       '@tiptap/core': 2.2.4(@tiptap/pm@2.2.4)
     dev: false
@@ -1852,7 +1857,7 @@ packages:
   /@tiptap/extension-text@2.2.4(@tiptap/core@2.2.4):
     resolution: {integrity: sha512-NlKHMPnRJXB+0AGtDlU0P2Pg+SdesA2lMMd7JzDUgJgL7pX2jOb8eUqSeOjFKuSzFSqYfH6C3o6mQiNhuQMv+g==}
     peerDependencies:
-      '@tiptap/core': ^2
+      '@tiptap/core': ^2.0.0
     dependencies:
       '@tiptap/core': 2.2.4(@tiptap/pm@2.2.4)
     dev: false
@@ -1860,7 +1865,7 @@ packages:
   /@tiptap/extension-underline@2.2.4(@tiptap/core@2.2.4):
     resolution: {integrity: sha512-jCHgIJMwtXlGHVy/j3L8/QvglHCikkHJw7YS5yf8E/8HlPh1tZfVy/IxdgacDOpUN30X+UPJZQDdVKymafgwdA==}
     peerDependencies:
-      '@tiptap/core': ^2
+      '@tiptap/core': ^2.0.0
     dependencies:
       '@tiptap/core': 2.2.4(@tiptap/pm@2.2.4)
     dev: true
@@ -1916,7 +1921,7 @@ packages:
   /@tiptap/vue-3@2.2.4(@tiptap/core@2.2.4)(@tiptap/pm@2.2.4)(vue@3.4.21):
     resolution: {integrity: sha512-6Rue56OUmDl/OT07QcLsH1UvYGUmV8OFSDCrLrUyku/2lAYHwHz6+KhAB5paZt70nEGIw03G1KCT074negj6NQ==}
     peerDependencies:
-      '@tiptap/core': ^2
+      '@tiptap/core': ^2.0.0
       '@tiptap/pm': ^2.0.0
       vue: ^3.0.0
     dependencies:
@@ -2252,7 +2257,7 @@ packages:
   /@videojs-player/vue@1.0.0(@types/video.js@7.3.57)(video.js@8.6.0)(vue@3.4.21):
     resolution: {integrity: sha512-WonTezRfKu3fYdQLt/ta+nuKH6gMZUv8l40Jke/j4Lae7IqeO/+lLAmBnh3ni88bwR+vkFXIlZ2Ci7VKInIYJg==}
     peerDependencies:
-      '@types/video.js': ^7
+      '@types/video.js': 7.x
       video.js: 7.x
       vue: 3.x
     dependencies:
@@ -3130,7 +3135,7 @@ packages:
     resolution: {integrity: sha512-rtdthzxKuyq6IzqX6jEcIzQF/YqccluefyCYheovBOLhFT/drQA9zj/UbRAa9J7C0o6EG6u3E6g+vKkay7/k3g==}
     engines: {node: ^10 || ^12 || >=14}
     peerDependencies:
-      postcss: ^8
+      postcss: ^8.0.9
     dependencies:
       postcss: 8.4.35
     dev: false
@@ -3201,7 +3206,7 @@ packages:
     resolution: {integrity: sha512-t0SFesj/ZV2OTylqQVOrFgEh5uanxbO6ZAdeCrNsUQ6fVuXwYTxJPNAGvGTxHbD68ldIJNec7PyYZDBrfDQ+6A==}
     engines: {node: ^10 || ^12 || >=14.0}
     peerDependencies:
-      postcss: ^8
+      postcss: ^8.2.15
     dependencies:
       css-declaration-sorter: 6.4.1(postcss@8.4.35)
       cssnano-utils: 3.1.0(postcss@8.4.35)
@@ -3239,7 +3244,7 @@ packages:
     resolution: {integrity: sha512-JQNR19/YZhz4psLX/rQ9M83e3z2Wf/HdJbryzte4a3NSuafyp9w/I4U+hx5C2S9g41qlstH7DEWnZaaj83OuEA==}
     engines: {node: ^10 || ^12 || >=14.0}
     peerDependencies:
-      postcss: ^8
+      postcss: ^8.2.15
     dependencies:
       postcss: 8.4.35
     dev: false
@@ -3248,7 +3253,7 @@ packages:
     resolution: {integrity: sha512-j+BKgDcLDQA+eDifLx0EO4XSA56b7uut3BQFH+wbSaSTuGLuiyTa/wbRYthUXX8LC9mLg+WWKe8h+qJuwTAbHw==}
     engines: {node: ^10 || ^12 || >=14.0}
     peerDependencies:
-      postcss: ^8
+      postcss: ^8.2.15
     dependencies:
       cssnano-preset-default: 5.2.14(postcss@8.4.35)
       lilconfig: 2.1.0
@@ -3773,6 +3778,7 @@ packages:
   /eslint-plugin-i@2.28.1(@typescript-eslint/parser@6.21.0)(eslint-import-resolver-typescript@3.6.1)(eslint@8.57.0):
     resolution: {integrity: sha512-a4oVt0j3ixNhGhvV4XF6NS7OWRFK2rrJ0Q5C4S2dSRb8FxZi31J0uUd5WJLL58wnVJ/OiQ1BxiXnFA4dWQO1Cg==}
     engines: {node: '>=12'}
+    deprecated: Please migrate to the brand new `eslint-plugin-import-x` instead
     peerDependencies:
       eslint: ^7.2.0 || ^8
     dependencies:
@@ -3888,6 +3894,7 @@ packages:
   /eslint-plugin-markdown@3.0.1(eslint@8.57.0):
     resolution: {integrity: sha512-8rqoc148DWdGdmYF6WSQFT3uQ6PO7zXYgeBpHAOAakX/zpq+NvFYbDA/H7PYzHajwtmaOzAwfxyl++x0g1/N9A==}
     engines: {node: ^12.22.0 || ^14.17.0 || >=16.0.0}
+    deprecated: Please use @eslint/markdown instead
     peerDependencies:
       eslint: ^6.0.0 || ^7.0.0 || ^8.0.0
     dependencies:
@@ -4092,6 +4099,7 @@ packages:
   /eslint@8.57.0:
     resolution: {integrity: sha512-dZ6+mexnaTIbSBZWgou51U6OmzIhYM2VcNdtiTtI7qPNZm35Akpr0f6vtw3w1Kmn5PYo+tZVfh13WrhpS6oLqQ==}
     engines: {node: ^12.22.0 || ^14.17.0 || >=16.0.0}
+    deprecated: This version is no longer supported. Please see https://eslint.org/version-support for other options.
     hasBin: true
     dependencies:
       '@eslint-community/eslint-utils': 4.4.0(eslint@8.57.0)
@@ -4469,6 +4477,7 @@ packages:
 
   /glob@7.2.3:
     resolution: {integrity: sha512-nFR0zLpU2YCaRxwoCJvL6UvCH2JFyFVIvwTLsIf21AuHlMskA1hhTdk+LlYJtOlYt9v6dvszD2BGRqBL+iQK9Q==}
+    deprecated: Glob versions prior to v9 are no longer supported
     dependencies:
       fs.realpath: 1.0.0
       inflight: 1.0.6
@@ -4672,6 +4681,7 @@ packages:
 
   /inflight@1.0.6:
     resolution: {integrity: sha512-k92I/b08q4wvFscXCLvqfsHCrjrF7yiXsQuIVvVE7N82W3+aqpzuUdBbfhWcy/FZR3/4IgflMgKLOsvPDrGCJA==}
+    deprecated: This module is not supported, and leaks memory. Do not use it. Check out lru-cache if you want a good and tested way to coalesce async requests by a key value, which is much more comprehensive and powerful.
     dependencies:
       once: 1.4.0
       wrappy: 1.0.2
@@ -5780,7 +5790,7 @@ packages:
   /postcss-calc@8.2.4(postcss@8.4.35):
     resolution: {integrity: sha512-SmWMSJmB8MRnnULldx0lQIyhSNvuDl9HfrZkaqqE/WHAhToYsAvDq+yAsA/kIyINDszOp3Rh0GFoNuH5Ypsm3Q==}
     peerDependencies:
-      postcss: ^8
+      postcss: ^8.2.2
     dependencies:
       postcss: 8.4.35
       postcss-selector-parser: 6.0.15
@@ -5791,7 +5801,7 @@ packages:
     resolution: {integrity: sha512-UsWQG0AqTFQmpBegeLLc1+c3jIqBNB0zlDGRWR+dQ3pRKJL1oeMzyqmH3o2PIfn9MBdNrVPWhDbT769LxCTLJQ==}
     engines: {node: ^10 || ^12 || >=14.0}
     peerDependencies:
-      postcss: ^8
+      postcss: ^8.2.15
     dependencies:
       browserslist: 4.23.0
       caniuse-api: 3.0.0
@@ -5804,7 +5814,7 @@ packages:
     resolution: {integrity: sha512-82pC1xkJZtcJEfiLw6UXnXVXScgtBrjlO5CBmuDQc+dlb88ZYheFsjTn40+zBVi3DkfF7iezO0nJUPLcJK3pvA==}
     engines: {node: ^10 || ^12 || >=14.0}
     peerDependencies:
-      postcss: ^8
+      postcss: ^8.2.15
     dependencies:
       browserslist: 4.23.0
       postcss: 8.4.35
@@ -5815,7 +5825,7 @@ packages:
     resolution: {integrity: sha512-+L8208OVbHVF2UQf1iDmRcbdjJkuBF6IS29yBDSiWUIzpYaAhtNl6JYnYm12FnkeCwQqF5LeklOu6rAqgfBZqQ==}
     engines: {node: ^10 || ^12 || >=14.0}
     peerDependencies:
-      postcss: ^8
+      postcss: ^8.2.15
     dependencies:
       postcss: 8.4.35
     dev: false
@@ -5824,7 +5834,7 @@ packages:
     resolution: {integrity: sha512-zmX3IoSI2aoenxHV6C7plngHWWhUOV3sP1T8y2ifzxzbtnuhk1EdPwm0S1bIUNaJ2eNbWeGLEwzw8huPD67aQw==}
     engines: {node: ^10 || ^12 || >=14.0}
     peerDependencies:
-      postcss: ^8
+      postcss: ^8.2.15
     dependencies:
       postcss: 8.4.35
     dev: false
@@ -5833,7 +5843,7 @@ packages:
     resolution: {integrity: sha512-zPz4WljiSuLWsI0ir4Mcnr4qQQ5e1Ukc3i7UfE2XcrwKK2LIPIqE5jxMRxO6GbI3cv//ztXDsXwEWT3BHOGh3A==}
     engines: {node: ^10 || ^12 || >=14.0}
     peerDependencies:
-      postcss: ^8
+      postcss: ^8.2.15
     dependencies:
       postcss: 8.4.35
     dev: false
@@ -5842,7 +5852,7 @@ packages:
     resolution: {integrity: sha512-21nOL7RqWR1kasIVdKs8HNqQJhFxLsyRfAnUDm4Fe4t4mCWL9OJiHvlHPjcd8zc5Myu89b/7wZDnOSjFgeWRtw==}
     engines: {node: ^10 || ^12 || >=14.0}
     peerDependencies:
-      postcss: ^8
+      postcss: ^8.2.15
     dependencies:
       postcss: 8.4.35
     dev: false
@@ -5875,7 +5885,7 @@ packages:
     resolution: {integrity: sha512-YCI9gZB+PLNskrK0BB3/2OzPnGhPkBEwmwhfYk1ilBHYVAZB7/tkTHFBAnCrvBBOmeYyMYw3DMjT55SyxMBzjQ==}
     engines: {node: ^10 || ^12 || >=14.0}
     peerDependencies:
-      postcss: ^8
+      postcss: ^8.2.15
     dependencies:
       postcss: 8.4.35
       postcss-value-parser: 4.2.0
@@ -5886,7 +5896,7 @@ packages:
     resolution: {integrity: sha512-0R2IuYpgU93y9lhVbO/OylTtKMVcHb67zjWIfCiKR9rWL3GUk1677LAqD/BcHizukdZEjT8Ru3oHRoAYoJy44g==}
     engines: {node: ^10 || ^12 || >=14.0}
     peerDependencies:
-      postcss: ^8
+      postcss: ^8.2.15
     dependencies:
       browserslist: 4.23.0
       caniuse-api: 3.0.0
@@ -5899,7 +5909,7 @@ packages:
     resolution: {integrity: sha512-el3mYTgx13ZAPPirSVsHqFzl+BBBDrXvbySvPGFnQcTI4iNslrPaFq4muTkLZmKlGk4gyFAYUBMH30+HurREyA==}
     engines: {node: ^10 || ^12 || >=14.0}
     peerDependencies:
-      postcss: ^8
+      postcss: ^8.2.15
     dependencies:
       postcss: 8.4.35
       postcss-value-parser: 4.2.0
@@ -5909,7 +5919,7 @@ packages:
     resolution: {integrity: sha512-VGvXMTpCEo4qHTNSa9A0a3D+dxGFZCYwR6Jokk+/3oB6flu2/PnPXAh2x7x52EkY5xlIHLm+Le8tJxe/7TNhzw==}
     engines: {node: ^10 || ^12 || >=14.0}
     peerDependencies:
-      postcss: ^8
+      postcss: ^8.2.15
     dependencies:
       colord: 2.9.3
       cssnano-utils: 3.1.0(postcss@8.4.35)
@@ -5921,7 +5931,7 @@ packages:
     resolution: {integrity: sha512-+mePA3MgdmVmv6g+30rn57USjOGSAyuxUmkfiWpzalZ8aiBkdPYjXWtHuwJGm1v5Ojy0Z0LaSYhHaLJQB0P8Jw==}
     engines: {node: ^10 || ^12 || >=14.0}
     peerDependencies:
-      postcss: ^8
+      postcss: ^8.2.15
     dependencies:
       browserslist: 4.23.0
       cssnano-utils: 3.1.0(postcss@8.4.35)
@@ -5933,7 +5943,7 @@ packages:
     resolution: {integrity: sha512-nPJu7OjZJTsVUmPdm2TcaiohIwxP+v8ha9NehQ2ye9szv4orirRU3SDdtUmKH+10nzn0bAyOXZ0UEr7OpvLehg==}
     engines: {node: ^10 || ^12 || >=14.0}
     peerDependencies:
-      postcss: ^8
+      postcss: ^8.2.15
     dependencies:
       postcss: 8.4.35
       postcss-selector-parser: 6.0.15
@@ -5943,7 +5953,7 @@ packages:
     resolution: {integrity: sha512-mSgUJ+pd/ldRGVx26p2wz9dNZ7ji6Pn8VWBajMXFf8jk7vUoSrZ2lt/wZR7DtlZYKesmZI680qjr2CeFF2fbUg==}
     engines: {node: ^10 || ^12 || >=14.0}
     peerDependencies:
-      postcss: ^8
+      postcss: ^8.2.15
     dependencies:
       postcss: 8.4.35
     dev: false
@@ -5952,7 +5962,7 @@ packages:
     resolution: {integrity: sha512-WP4KIM4o2dazQXWmFaqMmcvsKmhdINFblgSeRgn8BJ6vxaMyaJkwAzpPpuvSIoG/rmX3M+IrRZEz2H0glrQNEA==}
     engines: {node: ^10 || ^12 || >=14.0}
     peerDependencies:
-      postcss: ^8
+      postcss: ^8.2.15
     dependencies:
       postcss: 8.4.35
       postcss-value-parser: 4.2.0
@@ -5962,7 +5972,7 @@ packages:
     resolution: {integrity: sha512-6UpCb0G4eofTCQLFVuI3EVNZzBNPiIKcA1AKVka+31fTVySphr3VUgAIULBhxZkKgwLImhzMR2Bw1ORK+37INg==}
     engines: {node: ^10 || ^12 || >=14.0}
     peerDependencies:
-      postcss: ^8
+      postcss: ^8.2.15
     dependencies:
       postcss: 8.4.35
       postcss-value-parser: 4.2.0
@@ -5972,7 +5982,7 @@ packages:
     resolution: {integrity: sha512-mFpLspGWkQtBcWIRFLmewo8aC3ImN2i/J3v8YCFUwDnPu3Xz4rLohDO26lGjwNsQxB3YF0KKRwspGzE2JEuS0g==}
     engines: {node: ^10 || ^12 || >=14.0}
     peerDependencies:
-      postcss: ^8
+      postcss: ^8.2.15
     dependencies:
       postcss: 8.4.35
       postcss-value-parser: 4.2.0
@@ -5982,7 +5992,7 @@ packages:
     resolution: {integrity: sha512-oYiIJOf4T9T1N4i+abeIc7Vgm/xPCGih4bZz5Nm0/ARVJ7K6xrDlLwvwqOydvyL3RHNf8qZk6vo3aatiw/go3w==}
     engines: {node: ^10 || ^12 || >=14.0}
     peerDependencies:
-      postcss: ^8
+      postcss: ^8.2.15
     dependencies:
       postcss: 8.4.35
       postcss-value-parser: 4.2.0
@@ -5992,7 +6002,7 @@ packages:
     resolution: {integrity: sha512-DOEkzJ4SAXv5xkHl0Wa9cZLF3WCBhF3o1SKVxKQAa+0pYKlueTpCgvkFAHfk+Y64ezX9+nITGrDZeVGgITJXjg==}
     engines: {node: ^10 || ^12 || >=14.0}
     peerDependencies:
-      postcss: ^8
+      postcss: ^8.2.15
     dependencies:
       postcss: 8.4.35
       postcss-value-parser: 4.2.0
@@ -6002,7 +6012,7 @@ packages:
     resolution: {integrity: sha512-qnCL5jzkNUmKVhZoENp1mJiGNPcsJCs1aaRmURmeJGES23Z/ajaln+EPTD+rBeNkSryI+2WTdW+lwcVdOikrpA==}
     engines: {node: ^10 || ^12 || >=14.0}
     peerDependencies:
-      postcss: ^8
+      postcss: ^8.2.15
     dependencies:
       browserslist: 4.23.0
       postcss: 8.4.35
@@ -6013,7 +6023,7 @@ packages:
     resolution: {integrity: sha512-5upGeDO+PVthOxSmds43ZeMeZfKH+/DKgGRD7TElkkyS46JXAUhMzIKiCa7BabPeIy3AQcTkXwVVN7DbqsiCew==}
     engines: {node: ^10 || ^12 || >=14.0}
     peerDependencies:
-      postcss: ^8
+      postcss: ^8.2.15
     dependencies:
       normalize-url: 6.1.0
       postcss: 8.4.35
@@ -6024,7 +6034,7 @@ packages:
     resolution: {integrity: sha512-83ZJ4t3NUDETIHTa3uEg6asWjSBYL5EdkVB0sDncx9ERzOKBVJIUeDO9RyA9Zwtig8El1d79HBp0JEi8wvGQnA==}
     engines: {node: ^10 || ^12 || >=14.0}
     peerDependencies:
-      postcss: ^8
+      postcss: ^8.2.15
     dependencies:
       postcss: 8.4.35
       postcss-value-parser: 4.2.0
@@ -6034,7 +6044,7 @@ packages:
     resolution: {integrity: sha512-9UO79VUhPwEkzbb3RNpqqghc6lcYej1aveQteWY+4POIwlqkYE21HKWaLDF6lWNuqCobEAyTovVhtI32Rbv2RQ==}
     engines: {node: ^10 || ^12 || >=14.0}
     peerDependencies:
-      postcss: ^8
+      postcss: ^8.2.15
     dependencies:
       cssnano-utils: 3.1.0(postcss@8.4.35)
       postcss: 8.4.35
@@ -6045,7 +6055,7 @@ packages:
     resolution: {integrity: sha512-dE/y2XRaqAi6OvjzD22pjTUQ8eOfc6m/natGHgKFBK9DxFmIm69YmaRVQrGgFlEfc1HePIurY0TmDeROK05rIg==}
     engines: {node: ^10 || ^12 || >=14.0}
     peerDependencies:
-      postcss: ^8
+      postcss: ^8.2.15
     dependencies:
       browserslist: 4.23.0
       caniuse-api: 3.0.0
@@ -6056,7 +6066,7 @@ packages:
     resolution: {integrity: sha512-2fbdbmgir5AvpW9RLtdONx1QoYG2/EtqpNQbFASDlixBbAYuTcJ0dECwlqNqH7VbaUnEnh8SrxOe2sRIn24XyQ==}
     engines: {node: ^10 || ^12 || >=14.0}
     peerDependencies:
-      postcss: ^8
+      postcss: ^8.2.15
     dependencies:
       postcss: 8.4.35
       postcss-value-parser: 4.2.0
@@ -6070,7 +6080,7 @@ packages:
     resolution: {integrity: sha512-FARHN8pwH+WiS2OPCxJI8FuRJpTVnn6ZNFiqAM2aeW2LwTHWWmWgIyKC6cUo0L8aeKiF/14MNvnpls6R2PBeMQ==}
     engines: {node: '>=12.0'}
     peerDependencies:
-      postcss: ^8
+      postcss: ^8.3.3
     dependencies:
       postcss: 8.4.35
     dev: true
@@ -6079,7 +6089,7 @@ packages:
     resolution: {integrity: sha512-ovehqRNVCpuFzbXoTb4qLtyzK3xn3t/CUBxOs8LsnQjQrShaB4lKiHoVqY8ANaC0hBMHq5QVWk77rwGklFUDrg==}
     engines: {node: '>=18.0'}
     peerDependencies:
-      postcss: ^8
+      postcss: ^8.4.31
     dependencies:
       postcss: 8.4.35
     dev: true
@@ -6088,7 +6098,7 @@ packages:
     resolution: {integrity: sha512-AjKOeiwAitL/MXxQW2DliT28EKukvvbEWx3LBmJIRN8KfBGZbRTxNYW0kSqi1COiTZ57nZ9NW06S6ux//N1c9A==}
     engines: {node: '>=12.0'}
     peerDependencies:
-      postcss: ^8
+      postcss: ^8.4.29
     dependencies:
       postcss: 8.4.35
     dev: true
@@ -6103,7 +6113,7 @@ packages:
   /postcss-sorting@8.0.2(postcss@8.4.35):
     resolution: {integrity: sha512-M9dkSrmU00t/jK7rF6BZSZauA5MAaBW4i5EnJXspMwt4iqTh/L9j6fgMnbElEOfyRyfLfVbIHj/R52zHzAPe1Q==}
     peerDependencies:
-      postcss: ^8
+      postcss: ^8.4.20
     dependencies:
       postcss: 8.4.35
     dev: true
@@ -6112,7 +6122,7 @@ packages:
     resolution: {integrity: sha512-D75KsH1zm5ZrHyxPakAxJWtkyXew5qwS70v56exwvw542d9CRtTo78K0WeFxZB4G7JXKKMbEZtZayTGdIky/eA==}
     engines: {node: ^10 || ^12 || >=14.0}
     peerDependencies:
-      postcss: ^8
+      postcss: ^8.2.15
     dependencies:
       postcss: 8.4.35
       postcss-value-parser: 4.2.0
@@ -6123,7 +6133,7 @@ packages:
     resolution: {integrity: sha512-5JiODlELrz8L2HwxfPnhOWZYWDxVHWL83ufOv84NrcgipI7TaeRsatAhK4Tr2/ZiYldpK/wBvw5BD3qfaK96GA==}
     engines: {node: ^10 || ^12 || >=14.0}
     peerDependencies:
-      postcss: ^8
+      postcss: ^8.2.15
     dependencies:
       postcss: 8.4.35
       postcss-selector-parser: 6.0.15
@@ -6440,6 +6450,7 @@ packages:
 
   /rimraf@3.0.2:
     resolution: {integrity: sha512-JZkJMZkAGFFPP2YqXZXPbMlMBgsxzE8ILs4lMIX/2o0L9UBw9O/Y3o6wFw/i9YLapcUJWwqbi3kdxIPdC62TIA==}
+    deprecated: Rimraf versions prior to v4 are no longer supported
     hasBin: true
     dependencies:
       glob: 7.2.3
@@ -6604,10 +6615,12 @@ packages:
 
   /shikiji-core@0.10.2:
     resolution: {integrity: sha512-9Of8HMlF96usXJHmCL3Gd0Fcf0EcyJUF9m8EoAKKd98mHXi0La2AZl1h6PegSFGtiYcBDK/fLuKbDa1l16r1fA==}
+    deprecated: Deprecated, use @shikijs/core instead
     dev: true
 
   /shikiji@0.10.2:
     resolution: {integrity: sha512-wtZg3T0vtYV2PnqusWQs3mDaJBdCPWxFDrBM/SE5LfrX92gjUvfEMlc+vJnoKY6Z/S44OWaCRzNIsdBRWcTAiw==}
+    deprecated: Deprecated, use shiki instead
     dependencies:
       shikiji-core: 0.10.2
     dev: true
@@ -6797,7 +6810,7 @@ packages:
     resolution: {integrity: sha512-sBpcd5Hx7G6seo7b1LkpttvTz7ikD0LlH5RmdcBNb6fFR0Fl7LQwHDFr300q4cwUqi+IYrFGmsIHieMBfnN/Bw==}
     engines: {node: ^10 || ^12 || >=14.0}
     peerDependencies:
-      postcss: ^8
+      postcss: ^8.2.15
     dependencies:
       browserslist: 4.23.0
       postcss: 8.4.35
@@ -6818,7 +6831,7 @@ packages:
     resolution: {integrity: sha512-HDvpoOAQ1RpF+sPbDOT2Q2/YrBDEJDnUymmVmZ7mMCeNiFSdhRdyGEimBkz06wsN+HaFwUh249gDR+I9JR7Onw==}
     engines: {node: '>=18.12.0'}
     peerDependencies:
-      postcss: ^8
+      postcss: ^8.3.3
       stylelint: ^16.0.2
     peerDependenciesMeta:
       postcss:
@@ -6844,7 +6857,7 @@ packages:
     resolution: {integrity: sha512-WaLvkP689qSYUpJQPCo30TFJSSc3VzvvoWnrgp+7PpVby5o8fRUY1cZcP0sePZfjrFl9T8caGhcKg0GO34VDiQ==}
     engines: {node: '>=18.12.0'}
     peerDependencies:
-      postcss: ^8
+      postcss: ^8.3.3
       stylelint: ^16.1.0
     peerDependenciesMeta:
       postcss:
